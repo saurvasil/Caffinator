@@ -1,0 +1,11 @@
+.env
+.envrc
+*.log
+*.pem
+*.db
+__pycache__/
+.venv/
+node_modules/
+dashboard/.next/
+dashboard/.open-next/
+.sst/
